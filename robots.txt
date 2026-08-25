@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yaxiuw.github.io/heiliaomeiaa/sitemap.xml
